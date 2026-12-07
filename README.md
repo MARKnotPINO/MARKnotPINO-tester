@@ -1,9 +1,3 @@
---[[
-    MARKnotPINO tester
-    Taruh sebagai LocalScript di StarterPlayer > StarterPlayerScripts
-    Untuk dites di map milik sendiri (Roblox Studio / Play Test).
-]]
-
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local UIS = game:GetService("UserInputService")
